@@ -10,7 +10,7 @@
 | 姓名 | GitHub 帳號 | 負責 |
 |---|---|---|
 | 李孟凡 |limengfan-lgtm | 資料分析 |
-| 李孟凡 |limengfan-lgtm | 資料分析 |
+| 陳楷祥 |14121412a | 資料分析 |
 | 李孟凡 |limengfan-lgtm | 資料分析 |
 | 李孟凡 |limengfan-lgtm | 資料分析 |
 | 李孟凡 |limengfan-lgtm | 資料分析 |
