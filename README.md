@@ -11,7 +11,7 @@
 |---|---|---|
 | 李孟凡 |limengfan-lgtm | 資料分析 |
 | 陳楷祥 |14121412a | 資料分析 |
-| 李孟凡 |limengfan-lgtm | 資料分析 |
+| 李振允 |414500430 | 資料分析 |
 | 李孟凡 |limengfan-lgtm | 資料分析 |
 | 李孟凡 |limengfan-lgtm | 資料分析 |
 | 李孟凡 |limengfan-lgtm | 資料分析 |
