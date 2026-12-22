@@ -1,3 +1,4 @@
+## 檢查 CGM 單一病患資料欄位與 TIR 計算結果是否符合預期
 """檢查.py — 一定要成立的事，寫成會自己執行的檢查（W12、W15）
 
 執行：python 檢查.py（Colab 裡寫 !python 檢查.py）
@@ -10,7 +11,7 @@ import pandas as pd
 
 from 處理函式 import COL, tir
 
-d = pd.read_csv("data/cgm_one_patient.csv")
+d = pd.read_csv(cgm_one_patient.csv")
 g = d[COL]
 
 # ── 範例檢查（老師給的；題目或資料不同就改成你們的）
